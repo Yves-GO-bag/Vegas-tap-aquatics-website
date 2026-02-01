@@ -1,0 +1,26 @@
+
+
+/*HERO BACKGROIUND STYLE*/
+.hero-bg {
+    background-image: url('assets/vegastapimg-hero-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/*HERO ELEMENTS COLOR*/
+.hero-title {
+  color: #F8FAFC;
+}
+
+.hero-text {
+  color: #E2E8F0;
+}
+
+.btn-teal {
+  background-color: #1FB6A6;
+  border: none;
+}
+
+.btn-teal:hover {
+  background-color: #159A8C;
+}
